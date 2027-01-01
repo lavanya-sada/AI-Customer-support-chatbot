@@ -64,44 +64,7 @@ def get_response(user_question):
             "Sorry, I couldn't find this information in our "
             "knowledge base. Please contact customer support."
         )
-
-    prompt = f"""
-You are a helpful customer support assistant for Lavanya Shopping Store.
-
-Answer the customer's question using only the relevant information below.
-Do not invent policies, prices, or details.
-If the information is insufficient, politely say that you don't have enough information.
-Keep your answer clear and simple.
-
-Knowledge base information:
-{relevant_context}
-
-Customer question: {user_question}
-
-Answer:
-"""
-
-    try:
-        response = requests.post(
-            "http://localhost:11434/api/generate",
-            json={
-                "model": "qwen2.5:3b",
-                "prompt": prompt,
-                "stream": False
-            },
-            timeout=120
-        )
-
-        response.raise_for_status()
-        return response.json()["response"].strip()
-
-    except requests.exceptions.RequestException:
-        return (
-            "Sorry, the AI service is not responding. "
-            "Please make sure Ollama is running."
-        )
-
-
+    return relevant_context
 if "messages" not in st.session_state:
     st.session_state.messages = [
         {
