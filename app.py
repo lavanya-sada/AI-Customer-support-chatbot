@@ -62,6 +62,8 @@ def get_response(user_question):
             "Sorry, I couldn't find this information in our "
             "knowledge base. Please contact customer support."
         )
+    if "A:" in relevant_context:
+        return relevant_context.split("A:", 1)[1].strip()
     return relevant_context
 if "messages" not in st.session_state:
     st.session_state.messages = [
