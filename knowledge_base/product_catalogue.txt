@@ -1,0 +1,29 @@
+LAVANYA SHOPPING STORE - PRODUCT CATALOGUE
+
+1. Wireless Headphones
+Price: Rs. 1499
+Category: Electronics
+Description: Wireless headphones with Bluetooth connectivity.
+
+2. Smart Watch
+Price: Rs. 1999
+Category: Electronics
+Description: Smart watch with fitness tracking features.
+
+3. Casual Backpack
+Price: Rs. 899
+Category: Fashion
+Description: Lightweight backpack for daily use.
+
+4. Cotton T-Shirt
+Price: Rs. 499
+Category: Fashion
+Description: Comfortable cotton T-shirt.
+
+5. Water Bottle
+Price: Rs. 299
+Category: Home and Lifestyle
+Description: Reusable water bottle.
+
+All prices are in Indian Rupees.
+Products are subject to availability.

@@ -1,0 +1,103 @@
+Q: What is your store name?
+A: Our store name is Lavanya Shopping Store.
+
+Q: What products do you sell?
+A: We sell electronics, clothing and accessories.
+
+Q: How can I place an order?
+A: Select a product and complete the checkout process.
+
+Q: How can I check my order status?
+A: Contact customer support with your order ID.
+
+Q: How long does delivery take?
+A: Standard delivery usually takes 3 to 7 business days.
+
+Q: How can I track my order?
+A: Use your order ID to check tracking details.
+
+Q: Can I cancel my order?
+A: Orders may be cancelled before shipment.
+
+Q: Do you provide free shipping?
+A: Free shipping is available on eligible orders.
+
+Q: What payment methods are accepted?
+A: UPI, debit cards, credit cards and net banking.
+
+Q: What if my payment fails?
+A: Check your transaction status and contact support.
+
+Q: What if money is deducted but order is not placed?
+A: Contact support with your transaction reference.
+
+Q: Is cash on delivery available?
+A: COD is available for eligible orders.
+
+Q: How can I request a refund?
+A: Contact customer support to request a refund.
+
+Q: How long does a refund take?
+A: Approved refunds usually take 5 to 7 business days.
+
+Q: Can I return a product?
+A: Eligible products can be returned within 7 days.
+
+Q: How can I return a product?
+A: Contact support to submit a return request.
+
+Q: Can I exchange a product?
+A: Exchanges are available for eligible products.
+
+Q: What if I receive a damaged product?
+A: Contact support with order details and product photos.
+
+Q: Can I return an opened product?
+A: It depends on the product category and return policy.
+
+Q: How can I contact customer support?
+A: You can contact us through our chatbot.
+
+Q: Do you sell laptops?
+A: Yes, laptops are available in our store.
+
+Q: Do you sell mobile phones?
+A: Yes, mobile phones are available.
+
+Q: Are product specifications available?
+A: Yes, product specifications are available in the catalogue.
+
+Q: How can I check product availability?
+A: Ask customer support about the product.
+
+Q: Do products have a warranty?
+A: Warranty details depend on the product.
+
+Q: Can I change my delivery address?
+A: Address changes may be possible before shipment.
+
+Q: Do you deliver to all locations?
+A: Delivery depends on service availability.
+
+Q: Can I order multiple products?
+A: Yes, multiple products can be added to your cart.
+
+Q: How can I report a complaint?
+A: Contact customer support with complaint details.
+
+Q: What are customer support hours?
+A: Support is available Monday to Saturday, 9 AM to 6 PM.
+Q: What is the price of Wireless Headphones?
+A: Wireless Headphones cost Rs. 1499.
+
+Q: What is the price of Smart Watch?
+A: Smart Watch costs Rs. 1999.
+
+Q: What is the price of Casual Backpack?
+A: Casual Backpack costs Rs. 899.
+
+Q: What is the price of Cotton T-Shirt?
+A: Cotton T-Shirt costs Rs. 499.
+
+Q: What is the price of Water Bottle?
+A: Water Bottle costs Rs. 299.

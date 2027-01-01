@@ -1,0 +1,13 @@
+LAVANYA SHOPPING STORE
+PAYMENT SUPPORT INFORMATION
+
+1. We accept UPI payments.
+2. We accept debit and credit cards.
+3. We support net banking.
+4. Customers can check payment status in their order details.
+5. If payment is successful but the order is not confirmed, contact customer support.
+6. If money is deducted twice, contact our support team.
+7. Failed payments may be automatically reversed by the payment provider.
+8. Refund processing time depends on the payment provider.
+9. Customers should keep their transaction ID for payment-related queries.
+10. Never share your OTP, PIN or password with anyone.
