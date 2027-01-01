@@ -10,8 +10,6 @@ st.title("🤖 AI Customer Support Chatbot")
 st.write("Welcome to Lavanya Shopping Store!")
 
 knowledge_folder = Path("knowledge_base")
-
-
 @st.cache_data
 def load_knowledge_base():
     documents = []
@@ -19,12 +17,25 @@ def load_knowledge_base():
     for file_path in knowledge_folder.glob("*.txt"):
         content = file_path.read_text(encoding="utf-8")
 
-        # Keep FAQ question-answer pairs and document paragraphs together
-        blocks = [block.strip() for block in content.split("\n\n") if block.strip()]
+        # Keep the complete return policy together
+        if file_path.name == "return_refund_policy.txt":
+            documents.append(content.strip())
+            continue
+
+        blocks = [
+            block.strip()
+            for block in content.split("\n\n")
+            if block.strip()
+        ]
 
         for block in blocks:
             if len(block) > 1000:
-                lines = [line.strip() for line in block.splitlines() if line.strip()]
+                lines = [
+                    line.strip()
+                    for line in block.splitlines()
+                    if line.strip()
+                ]
+
                 for i in range(0, len(lines), 4):
                     chunk = "\n".join(lines[i:i + 4])
                     if chunk:
@@ -33,8 +44,6 @@ def load_knowledge_base():
                 documents.append(block)
 
     return documents
-
-
 knowledge_chunks = load_knowledge_base()
 
 if not knowledge_chunks:
