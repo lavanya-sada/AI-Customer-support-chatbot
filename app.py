@@ -51,9 +51,7 @@ def get_response(user_question):
     user_vector = vectorizer.transform([user_question])
 
     similarity = cosine_similarity(user_vector, knowledge_vectors)[0]
-
-    best_matches = similarity.argsort()[-3:][::-1]
-
+    best_matches = similarity.argsort()[-1:][::-1]
     relevant_context = "\n\n".join(
         knowledge_chunks[index] for index in best_matches
         if similarity[index] > 0
