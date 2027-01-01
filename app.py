@@ -55,6 +55,11 @@ knowledge_vectors = vectorizer.fit_transform(knowledge_chunks)
 
 
 def get_response(user_question):
+    question = user_question.lower()
+
+    if any(word in question for word in ["return", "refund", "exchange"]):
+        policy_path = knowledge_folder / "return_refund_policy.txt"
+        return policy_path.read_text(encoding="utf-8").strip()
     if user_question.lower().strip() in ["hello", "hi", "hey"]:
         return "Hello! Welcome to Lavanya Shopping Store. How can I help you today?"
     user_vector = vectorizer.transform([user_question])
