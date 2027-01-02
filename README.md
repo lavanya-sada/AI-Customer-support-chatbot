@@ -59,7 +59,7 @@ Deployment
 
 The chatbot is deployed using Streamlit Community Cloud.
 
-Live Application: [Add your Streamlit App URL]
+Live Application: [https://ai-customer-support-chatbot-dnbzzcq5rypg93eqfw8kft.streamlit.app/]
 
 Screenshots
 
